@@ -1,0 +1,10 @@
+{
+	"id": "learning-coach",
+	"name": "Learning Coach",
+	"version": "0.2.0",
+	"minAppVersion": "1.5.0",
+	"description": "Source-grounded explain, quiz, and review workflows for Obsidian notes using the local Codex CLI.",
+	"author": "Bojan Janjatovic",
+	"authorUrl": "https://github.com/orange-dot",
+	"isDesktopOnly": true
+}

@@ -1,0 +1,29 @@
+{
+	"name": "learning-coach",
+	"version": "0.2.0",
+	"description": "Source-grounded explain, quiz, and review assistant for Obsidian notes powered by the local Codex CLI.",
+	"author": "Bojan Janjatovic",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+	},
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin",
+		"learning",
+		"quiz",
+		"codex"
+	],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^16.11.6",
+		"esbuild": "0.25.5",
+		"tslib": "2.4.0",
+		"typescript": "^5.8.3"
+	},
+	"dependencies": {
+		"obsidian": "latest"
+	}
+}

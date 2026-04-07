@@ -1,0 +1,227 @@
+.learning-coach-modal .modal {
+	width: min(920px, 90vw);
+	max-width: 920px;
+}
+
+.learning-coach-modal .modal-content {
+	max-height: 80vh;
+}
+
+.learning-coach-modal-content {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.learning-coach-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.learning-coach-modal-header h2 {
+	margin: 0;
+}
+
+.learning-coach-modal-actions {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	flex-shrink: 0;
+}
+
+.learning-coach-rendered {
+	overflow: auto;
+	padding-right: 0.5rem;
+}
+
+.learning-coach-rendered .callout {
+	margin: 0.75rem 0;
+}
+
+.learning-coach-busy-modal .modal {
+	width: min(420px, 80vw);
+	max-width: 420px;
+}
+
+.learning-coach-busy {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	gap: 0.75rem;
+	padding: 1rem 0.5rem;
+}
+
+.learning-coach-busy h3,
+.learning-coach-busy p {
+	margin: 0;
+}
+
+.learning-coach-spinner {
+	width: 28px;
+	height: 28px;
+	border-radius: 999px;
+	border: 3px solid var(--background-modifier-border);
+	border-top-color: var(--interactive-accent);
+	animation: learning-coach-spin 0.85s linear infinite;
+}
+
+@keyframes learning-coach-spin {
+	from {
+		transform: rotate(0deg);
+	}
+
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.learning-coach-quiz-view {
+	padding: 0.9rem;
+	overflow-y: auto;
+}
+
+.learning-coach-quiz-header {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	margin-bottom: 0.9rem;
+}
+
+.learning-coach-quiz-header h2 {
+	margin: 0;
+	font-size: 1.1rem;
+	line-height: 1.3;
+}
+
+.learning-coach-quiz-progress {
+	color: var(--text-muted);
+	font-size: 0.9rem;
+}
+
+.learning-coach-review-progress {
+	color: var(--interactive-accent);
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+
+.learning-coach-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding: 0.95rem;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 12px;
+	background: var(--background-secondary);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	margin-bottom: 0.9rem;
+}
+
+.learning-coach-card h2,
+.learning-coach-card h3,
+.learning-coach-card h4,
+.learning-coach-card p {
+	margin: 0;
+}
+
+.learning-coach-busy-card,
+.learning-coach-error-card {
+	align-items: flex-start;
+}
+
+.learning-coach-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.learning-coach-answer-box {
+	width: 100%;
+	min-height: 10rem;
+	resize: vertical;
+	font: inherit;
+	line-height: 1.45;
+	padding: 0.75rem 0.85rem;
+	border-radius: 10px;
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-primary);
+}
+
+.learning-coach-answer-box:focus {
+	outline: 2px solid var(--interactive-accent);
+	outline-offset: 1px;
+}
+
+.learning-coach-hint {
+	padding: 0.8rem 0.9rem;
+	border-left: 3px solid var(--interactive-accent);
+	border-radius: 8px;
+	background: color-mix(in srgb, var(--interactive-accent) 8%, var(--background-primary));
+}
+
+.learning-coach-hint strong {
+	display: block;
+	margin-bottom: 0.35rem;
+}
+
+.learning-coach-score-badge {
+	display: inline-flex;
+	align-items: center;
+	width: fit-content;
+	padding: 0.3rem 0.6rem;
+	border-radius: 999px;
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	font-weight: 600;
+	font-size: 0.9rem;
+}
+
+.learning-coach-success {
+	padding: 0.7rem 0.8rem;
+	border-radius: 8px;
+	background: color-mix(in srgb, var(--color-green) 14%, var(--background-primary));
+	color: var(--text-normal);
+}
+
+.learning-coach-error-card {
+	border-color: color-mix(in srgb, var(--color-red) 40%, var(--background-modifier-border));
+	background: color-mix(in srgb, var(--color-red) 7%, var(--background-secondary));
+}
+
+.learning-coach-list-block {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+}
+
+.learning-coach-list-block ul {
+	margin: 0;
+	padding-left: 1.1rem;
+}
+
+.learning-coach-list-block li + li {
+	margin-top: 0.25rem;
+}
+
+.learning-coach-evidence-block {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding: 0.8rem 0.9rem;
+	border-radius: 10px;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+}
+
+.learning-coach-evidence-block h4 {
+	margin: 0;
+}
+
+.learning-coach-evidence-block blockquote {
+	margin: 0;
+	padding: 0.45rem 0 0.45rem 0.8rem;
+	border-left: 3px solid var(--interactive-accent);
+	color: var(--text-muted);
+}
